@@ -11,7 +11,7 @@
     "lint": "biome check ."
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.3",
+    "@hono/node-server": "^2.1.13",
     "@kortyx/openrouter": "workspace:*",
     "@kortyx/telemetry": "workspace:*",
     "hono": "^4.13.12",
@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@types/node": "catalog:",
-    "tsx": "^4.21.0",
+    "tsx": "^4.23.16",
     "typescript": "catalog:",
     "vitest": "catalog:"
   }
